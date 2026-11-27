@@ -8,8 +8,8 @@
 */
 
 export const bubble_sort = (a) =>  {
-    let array = Array.from(a)
     let comparisonCount = 0
+    let array = Array.from(a)
     let start = performance.now()
 
     for (let i = 0; i < array.length; i++) {
