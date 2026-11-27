@@ -7,9 +7,10 @@
     - (i.e. which number is first, second, third... etc)
 */
 
-export const selection_sort = (array) =>  {
-    let start = performance.now()
+export const selection_sort = (a) =>  {
     let comparisonCount = 0
+    let array = Array.from(a)
+    let start = performance.now()
 
     for (let i=0; i < array.length-1; i++) {
         let minIndex = i

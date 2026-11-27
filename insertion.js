@@ -12,10 +12,10 @@ function numberWithCommas(x) {
     return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 }
 
-
-export const insertion_sort = (array) =>  {
-    let start = performance.now()
+export const insertion_sort = (a) =>  {
     let comparisonCount = 0
+    let array = Array.from(a)
+    let start = performance.now()
 
     for (let i = 1; i < array.length; i++) {
         
@@ -38,4 +38,6 @@ export const insertion_sort = (array) =>  {
 
     let end = performance.now()
     console.log(`Insertion Sort on ${array.length} items took = ${(end-start).toFixed(2)}ms, with ${comparisonCount.toLocaleString('en-US')} comparisons`)
+    console.log(a[3], array[3])
+    return array
 }

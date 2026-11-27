@@ -7,9 +7,10 @@
     - (i.e. slowly move the biggest number to the back)
 */
 
-export const bubble_sort = (array) =>  {
-    let start = performance.now()
+export const bubble_sort = (a) =>  {
+    let array = Array.from(a)
     let comparisonCount = 0
+    let start = performance.now()
 
     for (let i = 0; i < array.length; i++) {
         for (let j = 0; j < (array.length - i - 1); j++) {
