@@ -1,7 +1,7 @@
 import { bubble_sort } from "./bubble.js";
-import { selection_sort } from "./selection.js";
+import { selection_sort } from "./consts/selection.js";
 import { insertion_sort } from "./insertion.js";
-import { ARRAY50, ARRAY100, ARRAY500 } from "./consts/constants.js"
+import { ARRAY50, ARRAY100, ARRAY500 } from "./consts/arrays.js"
 
 
 
