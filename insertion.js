@@ -8,10 +8,6 @@
     - (i.e. whichc number is )
 */
 
-function numberWithCommas(x) {
-    return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
-}
-
 export const insertion_sort = (a) =>  {
     let comparisonCount = 0
     let array = Array.from(a)
