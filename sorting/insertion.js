@@ -5,7 +5,7 @@
     2. Compare the curr value to the numbers behind it
     3. For each index, if the numbers behind it are bigger, move each numbers up
     4. If the number behind it is smaller, place it in fron of that number
-    - (i.e. whichc number is )
+    - (i.e. position should each number be placed in)
 */
 
 export const insertion_sort = (a) =>  {
